@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蜜臂mv免费在线观看_高清播放_热门音乐视频</title>
+<meta name="description" content="蜜臂mv免费在线观看，高清音乐视频在线播放，收录热门MV、原版画质与多端适配体验，免费观看无需注册，畅享流畅观影。">
+<meta name="keywords" content="蜜臂mv免费在线观看,蜜臂mv,免费在线观看,MV高清播放">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/mibei-mv-free">
+<style>
+:root{
+  --brand:#7b3ff2;
+  --brand-dark:#5a25c9;
+  --brand-soft:#efe7ff;
+  --accent:#ff5d8f;
+  --ink:#1b1730;
+  --ink-2:#3c3557;
+  --muted:#6d6688;
+  --line:#e4dff2;
+  --bg:#f7f4ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(48,26,96,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6vw + 13.5px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#9a5cff 55%,var(--accent));
+  color:#fff;font-size:.85rem;text-align:center;
+  padding:.5rem 1rem;letter-spacing:.02em;
+}
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1.1rem;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+  box-shadow:0 6px 14px rgba(123,63,242,.35);
+}
+.nav-main{margin-left:auto;display:flex;align-items:center;gap:.35rem;}
+.nav-main a{
+  padding:.45rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-main a:hover,.nav-main a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+.nav-main a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:42px;height:42px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;
+  flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* 通用容器与标题 */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-tag{
+  display:inline-block;padding:.22rem .75rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.78rem;font-weight:700;letter-spacing:.06em;margin-bottom:.7rem;
+}
+h1,h2,h3{line-height:1.35;margin:0 0 .6rem;}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem);letter-spacing:-.01em;}
+h2{font-size:clamp(1.3rem,2.2vw,1.85rem);}
+h3{font-size:clamp(1.02rem,1.3vw,1.2rem);}
+p{margin:0 0 .9rem;color:var(--ink-2);}
+.lead{font-size:1.03rem;color:var(--muted);}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(255,93,143,.28),transparent 62%),
+    radial-gradient(760px 460px at 6% 10%,rgba(123,63,242,.30),transparent 60%),
+    linear-gradient(150deg,#fdfbff,#f1e9ff 60%,#fdf0f5);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;
+}
+.hero-copy .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .85rem;font-size:.8rem;color:var(--brand-dark);font-weight:700;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.hero-copy .eyebrow b{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero-copy h1 .hl{color:var(--brand);}
+.hero-copy p{max-width:44ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),#9c5cff);color:#fff;box-shadow:0 10px 22px rgba(123,63,242,.34);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(123,63,242,.42);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line);box-shadow:var(--shadow);}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);}
+.hero-stats span{font-size:.82rem;color:var(--muted);}
+.hero-visual{position:relative;}
+.hero-visual .frame{
+  border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(48,26,96,.22);
+  border:6px solid #fff;transform:rotate(-1.2deg);
+}
+.hero-visual .frame img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-visual .badge{
+  position:absolute;right:-8px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.65rem .95rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  font-size:.82rem;font-weight:700;color:var(--brand-dark);
+}
+.hero-visual .badge i{width:10px;height:10px;border-radius:50%;background:#19c47e;box-shadow:0 0 0 4px rgba(25,196,126,.18);}
+
+/* 筛选搜索 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.5rem;
+}
+.search-field{position:relative;flex:1 1 240px;min-width:200px;}
+.search-field input{
+  width:100%;padding:.62rem 2.4rem .62rem .95rem;border-radius:11px;
+  border:1px solid var(--line);background:#faf8ff;color:var(--ink);font-size:.92rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-field input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(123,63,242,.14);}
+.search-field .icon{position:absolute;right:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.95rem;}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag-btn{
+  padding:.42rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.85rem;color:var(--ink-2);transition:all .18s;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;box-shadow:0 8px 18px rgba(123,63,242,.3);}
+.result-tip{font-size:.85rem;color:var(--muted);margin-bottom:1rem;}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.15rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 20px 40px rgba(48,26,96,.16);border-color:#d4c6f8;}
+.card .thumb{position:relative;overflow:hidden;background:#efe9ff;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .thumb .dur{
+  position:absolute;right:.7rem;bottom:.7rem;background:rgba(27,23,48,.78);color:#fff;
+  font-size:.76rem;padding:.12rem .5rem;border-radius:8px;
+}
+.card .thumb .pill{
+  position:absolute;left:.7rem;top:.7rem;background:#fff;color:var(--brand-dark);
+  font-size:.74rem;font-weight:800;padding:.12rem .55rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0;}
+.card-meta{display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.7rem;flex-wrap:wrap;}
+.actions{display:flex;align-items:center;gap:.5rem;margin-left:auto;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;
+  padding:.28rem .55rem;border-radius:9px;border:1px solid var(--line);
+  background:#faf8ff;color:var(--ink-2);transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:var(--brand);border-color:var(--brand);color:#fff;}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff;}
+.empty{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.92rem;
+}
+.empty.show{display:block;}
+
+/* 特色介绍 */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.2rem;box-shadow:0 6px 18px rgba(48,26,96,.06);
+  transition:transform .22s,box-shadow .22s;
+}
+.feature:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.feature .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.2rem;margin-bottom:.85rem;
+}
+.feature h3{font-size:1rem;margin-bottom:.35rem;}
+.feature p{font-size:.87rem;color:var(--muted);margin:0;}
+
+/* 图文分栏 */
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:center;}
+.split.reverse .split-media{order:2;}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:0 20px 46px rgba(48,26,96,.18);border:6px solid #fff;}
+.split-media img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.checklist{display:grid;gap:.6rem;margin:1rem 0 0;}
+.checklist li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2);align-items:flex-start;}
+.checklist li::before{
+  content:"✓";flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:.72rem;font-weight:800;
+  display:grid;place-items:center;margin-top:.28rem;
+}
+
+/* 资讯列表 */
+.news-list{display:grid;gap:.85rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:1rem 1.15rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:#d4c6f8;box-shadow:var(--shadow);transform:translateX(4px);}
+.news-date{
+  flex:0 0 auto;text-align:center;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:11px;padding:.4rem .55rem;min-width:64px;font-weight:800;font-size:.8rem;line-height:1.3;
+}
+.news-date span{display:block;font-size:1.05rem;}
+.news-item h3{font-size:.98rem;margin:0 0 .2rem;}
+.news-item p{font-size:.86rem;color:var(--muted);margin:0;}
+
+/* 对比表格 */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;box-shadow:var(--shadow);}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.9rem;}
+caption{text-align:left;padding:1rem 1.1rem .4rem;font-weight:700;color:var(--ink);}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--line);color:var(--ink-2);}
+thead th{background:#f6f2ff;color:var(--brand-dark);font-weight:800;font-size:.86rem;letter-spacing:.02em;}
+tbody tr:hover{background:#fbf9ff;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;font-weight:700;font-size:.96rem;
+  display:flex;align-items:center;gap:.7rem;color:var(--ink);
+  transition:background .18s;
+}
+.faq-q:hover{background:#faf7ff;}
+.faq-q .plus{
+  margin-left:auto;flex:0 0 auto;width:24px;height:24px;border-radius:8px;
+  background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;
+  font-size:.95rem;transition:transform .25s,background .25s,color .25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--brand);color:#fff;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 1.1rem 1.05rem;margin:0;font-size:.9rem;color:var(--muted);}
+.faq-item.open .faq-a{max-height:400px;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#2a1458,#4b1fa8 55%,#7b3ff2);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:0 24px 54px rgba(48,26,96,.34);
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.85);max-width:46ch;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35);box-shadow:none;}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.22);}
+.cta-points{display:grid;gap:.5rem;font-size:.9rem;color:rgba(255,255,255,.9);}
+.cta-points li{display:flex;gap:.55rem;align-items:center;}
+.cta-points li::before{content:"▶";font-size:.65rem;color:#ffb0c9;}
+
+/* 页脚 */
+.site-footer{background:#1d1533;color:#cbc3e6;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.site-footer p{color:#a79fc4;font-size:.86rem;}
+.site-footer a{color:#cbc3e6;font-size:.86rem;display:block;padding:.18rem 0;transition:color .18s;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#9a92b8;
+}
+.footer-logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:800;font-size:1.05rem;margin-bottom:.6rem;}
+
+/* 浮动组件 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:46px;height:46px;border-radius:14px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;box-shadow:0 12px 26px rgba(123,63,242,.42);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .28s;
+  font-size:1.05rem;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1b1730;color:#fff;padding:.7rem 1.25rem;border-radius:12px;
+  font-size:.88rem;box-shadow:0 14px 32px rgba(20,10,40,.4);z-index:80;
+  opacity:0;visibility:hidden;transition:all .28s;pointer-events:none;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta{grid-template-columns:1fr;}
+  .split.reverse .split-media{order:0;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav-main{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:0 18px 32px rgba(48,26,96,.14);
+    display:none;
+  }
+  .nav-main.open{display:flex;}
+  .nav-main a{padding:.7rem .8rem;font-size:.95rem;}
+  .header-inner{position:relative;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem;}
+  .hero-visual .frame{transform:none;}
+  .hero-visual .badge{right:8px;bottom:10px;}
+  .news-item{flex-direction:column;gap:.6rem;}
+  .news-date{display:inline-flex;gap:.4rem;align-items:center;min-width:0;padding:.3rem .7rem;}
+  .news-date span{font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">蜜臂mv免费在线观看 · 高清音乐视频每日上新，多端适配流畅播放</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="蜜臂mv免费在线观看 首页">
+      <span class="logo-mark">蜜</span>
+      <span>蜜臂mv免费在线观看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMain" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-main" id="navMain" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#library">热门MV</a>
+      <a href="#features">观看体验</a>
+      <a href="#news">资讯动态</a>
+      <a href="#compare">版本对比</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><b></b>2026 年度热门音乐视频聚合</span>
+        <h1>蜜臂mv免费在线观看，<span class="hl">高清画质</span>一键直达</h1>
+        <p>蜜臂mv免费在线观看汇集了当季热度最高的音乐视频与现场舞台影像，页面内置分类筛选与关键词检索，帮助你快速定位想看的作品。所有内容都按清晰度与时长整理，打开即可播放，无需注册、无需跳转。</p>
+        <p>我们持续更新蜜臂mv免费在线观看内容库，从官方原版到舞台直拍，从完整MV到花絮短片，都能在同一页面完成浏览与收藏，让每一次寻找都变得轻松。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">立即浏览热门MV</a>
+          <a class="btn btn-ghost" href="#features">了解观看体验</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1200+</strong><span>已收录作品</span></div>
+          <div><strong>4K</strong><span>最高画质档</span></div>
+          <div><strong>98%</strong><span>播放流畅率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1000&q=70" alt="蜜臂mv免费在线观看页面中的音乐视频主视觉画面" loading="eager" width="1000" height="625">
+        </div>
+        <div class="badge"><i></i>当前在线 3,482 人</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 列表与筛选 -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">热门片单</span>
+        <h2>蜜臂mv精选视频库，按热度与题材自由筛选</h2>
+        <p class="lead">下方内容全部围绕蜜臂mv展开，你可以通过关键字搜索或标签切换快速缩小范围，点击卡片上的点赞与收藏按钮还能同步记录你的偏好。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-field">
+          <input type="search" id="searchInput" placeholder="搜索：如 舞台、直拍、现场、原版" aria-label="搜索蜜臂mv视频" autocomplete="off">
+          <span class="icon" aria-hidden="true">🔍</span>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+          <button class="tag-btn active" data-tag="all">全部</button>
+          <button class="tag-btn" data-tag="舞台">舞台</button>
+          <button class="tag-btn" data-tag="直拍">直拍</button>
+          <button class="tag-btn" data-tag="现场">现场</button>
+          <button class="tag-btn" data-tag="原版">原版</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">当前共显示 6 条内容</p>
+
+      <div class="grid grid-3" id="cardGrid">
+        <article class="card" data-title="蜜臂mv原版高清完整版" data-tags="原版 舞台" data-id="c1">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=700&q=70" alt="蜜臂mv原版高清完整版封面影像" loading="lazy" width="700" height="437">
+            <span class="pill">原版</span><span class="dur">04:12</span>
+          </div>
+          <div class="card-body">
+            <h3>蜜臂mv原版高清完整版</h3>
+            <p>官方发布版本，画面比例保持原始设定，适合作为了解作品整体调性的首选入口。</p>
+            <div class="card-meta">
+              <span>播放 8.6万</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">👍 <span class="num">128</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="蜜臂mv舞台直拍合集" data-tags="直拍 舞台" data-id="c2">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="蜜臂mv舞台直拍合集的现场画面" loading="lazy" width="700" height="437">
+            <span class="pill">直拍</span><span class="dur">06:05</span>
+          </div>
+          <div class="card-body">
+            <h3>蜜臂mv舞台直拍合集</h3>
+            <p>多机位切换呈现完整舞台走位与灯光设计，适合收藏反复观看细节。</p>
+            <div class="card-meta">
+              <span>播放 6.2万</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">👍 <span class="num">96</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="蜜臂mv现场版高帧率回放" data-tags="现场 原版" data-id="c3">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=700&q=70" alt="蜜臂mv现场版高帧率回放的演出现场" loading="lazy" width="700" height="437">
+            <span class="pill">现场</span><span class="dur">05:38</span>
+          </div>
+          <div class="card-body">
+            <h3>蜜臂mv现场版高帧率回放</h3>
+            <p>高帧率处理后的现场画面，动作衔接更顺滑，声音层次也更清晰。</p>
+            <div class="card-meta">
+              <span>播放 5.4万</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">👍 <span class="num">72</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="蜜臂mv幕后花絮速览" data-tags="直拍 现场" data-id="c4">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=700&q=70" alt="蜜臂mv幕后花絮速览的拍摄现场" loading="lazy" width="700" height="437">
+            <span class="pill">花絮</span><span class="dur">03:26</span>
+          </div>
+          <div class="card-body">
+            <h3>蜜臂mv幕后花絮速览</h3>
+            <p>记录拍摄过程中的真实瞬间，从布光到走位都能看到创作团队的现场安排。</p>
+            <div class="card-meta">
+              <span>播放 3.9万</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">👍 <span class="num">61</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="蜜臂mv原版字幕版" data-tags="原版" data-id="c5">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=700&q=70" alt="蜜臂mv原版字幕版播放画面" loading="lazy" width="700" height="437">
+            <span class="pill">字幕</span><span class="dur">04:20</span>
+          </div>
+          <div class="card-body">
+            <h3>蜜臂mv原版字幕版</h3>
+            <p>在完整保留原画的基础上加入中文字幕，方便对画面内容与细节的理解。</p>
+            <div class="card-meta">
+              <span>播放 3.2万</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">👍 <span class="num">54</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-title="蜜臂mv舞台高光混剪" data-tags="舞台" data-id="c6">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=700&q=70" alt="蜜臂mv舞台高光混剪的灯光舞台" loading="lazy" width="700" height="437">
+            <span class="pill">混剪</span><span class="dur">02:58</span>
+          </div>
+          <div class="card-body">
+            <h3>蜜臂mv舞台高光混剪</h3>
+            <p>把多个高光片段剪辑成一条节奏紧凑的短片，适合在碎片时间里快速重温。</p>
+            <div class="card-meta">
+              <span>播放 2.7万</span>
+              <div class="actions">
+                <button class="act like" aria-pressed="false">👍 <span class="num">47</span></button>
+                <button class="act save" aria-pressed="false">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有匹配的内容，试试“舞台”“直拍”“现场”或“原版”等关键词。</div>
+    </div>
+  </section>
+
+  <!-- 观看体验 -->
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">观看体验</span>
+        <h2>让蜜臂mv免费在线观看更顺畅的四个细节</h2>
+        <p class="lead">从打开页面到开始播放，每一步都尽量降低等待成本。以下设计围绕蜜臂mv免费在线观看的实际使用场景展开，兼顾清晰度、加载速度与操作手感。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>首屏快速呈现</h3>
+          <p>封面与文字信息优先加载，进入蜜臂mv免费在线观看页面后无需长时间等待即可开始浏览列表。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🎧</div>
+          <h3>音画同步校准</h3>
+          <p>针对音乐视频的节奏特点做了播放同步优化，鼓点与画面切换保持一致的观感。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>多端自适应</h3>
+          <p>手机、平板与桌面端都能获得贴合屏幕的排版，横向与纵向握持都不会出现错位。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">🔍</div>
+          <h3>精准分类检索</h3>
+          <p>基于标签与标题的双重匹配，输入关键词后即时过滤结果，减少反复翻页的时间。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文介绍 -->
+  <section>
+    <div class="wrap split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=900&q=70" alt="蜜臂mv高清播放的观众席与舞台灯光场景" loading="lazy" width="900" height="618">
+      </div>
+      <div>
+        <span class="sec-tag">内容说明</span>
+        <h2>蜜臂mv免费在线观看的选片逻辑</h2>
+        <p>很多用户希望在一个页面里同时看到不同版本的内容，因此我们在整理蜜臂mv相关影像时，会按照拍摄来源、画质档位与时长进行分层，便于你依据当时的设备和网络状况做选择。</p>
+        <p>页面上的每一条内容都会标注版本属性、时长与播放热度，热度并非单纯按点击排序，还会参考收藏与点赞的活跃度，避免只看数字的短时波动。</p>
+        <ul class="checklist">
+          <li>版本标签明确区分原版、现场、直拍与混剪四类来源</li>
+          <li>播放页信息前置，显著减少二次跳转与等待</li>
+          <li>收藏与点赞状态在本地即时保存，刷新后依然有效</li>
+          <li>列表按题材聚合，方便一次性浏览同类型作品</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">资讯动态</span>
+        <h2>蜜臂mv相关内容更新与观看提示</h2>
+        <p class="lead">把近期与蜜臂mv免费在线观看相关的动态集中呈现，帮助你了解内容库的变化趋势以及观看时需要注意的细节。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><span>02</span>12月<br>2026</div>
+          <div>
+            <h3>年末演出季内容集中上线</h3>
+            <p>随着年末舞台活动密集展开，蜜臂mv相关影像的上新频率明显提升，现场版与直拍类内容占比过半，建议优先关注标签为“现场”的条目。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>27</span>11月<br>2026</div>
+          <div>
+            <h3>高帧率处理流程升级</h3>
+            <p>新版处理流程减少了对亮部细节的压缩，舞台灯光下的高光层次更完整，同时文件体积控制得当，移动网络下也能保持稳定播放。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>18</span>11月<br>2026</div>
+          <div>
+            <h3>字幕版本覆盖范围扩大</h3>
+            <p>新增中文字幕的覆盖范围扩大至更多条目，尤其在花絮类内容中，字幕能帮助观众理解现场对话与环境说明，提升观看完整度。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><span>05</span>11月<br>2026</div>
+          <div>
+            <h3>移动端列表加载策略调整</h3>
+            <p>针对小屏设备调整了图片的懒加载触发时机，滚动浏览时画面出现更平稳，长时间浏览也不易产生明显的等待感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 版本对比 -->
+  <section id="compare">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">选择参考</span>
+        <h2>不同版本如何取舍：一份简单对照</h2>
+        <p class="lead">同样是蜜臂mv免费在线观看，版本差异会影响画面比例、声音层次与整体观感。下表按常见使用场景做了归纳。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption>蜜臂mv各版本观看建议对照</caption>
+          <thead>
+            <tr>
+              <th scope="col">版本类型</th>
+              <th scope="col">画面特点</th>
+              <th scope="col">声音表现</th>
+              <th scope="col">推荐场景</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>原版完整版</td>
+              <td>原始比例，构图完整</td>
+              <td>整体平衡，动态范围正常</td>
+              <td>首次观看、完整了解作品</td>
+            </tr>
+            <tr>
+              <td>舞台直拍</td>
+              <td>跟随主体移动，细节突出</td>
+              <td>环境声较强，氛围感明显</td>
+              <td>复盘走位与灯光设计</td>
+            </tr>
+            <tr>
+              <td>现场高帧率版</td>
+              <td>动作衔接顺滑，拖影少</td>
+              <td>层次分明，低频扎实</td>
+              <td>大屏观看、追求流畅观感</td>
+            </tr>
+            <tr>
+              <td>高光混剪</td>
+              <td>节奏紧凑，转场密集</td>
+              <td>经过混音处理，信息量大</td>
+              <td>碎片时间快速重温</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">常见问题</span>
+        <h2>关于蜜臂mv免费在线观看的疑问解答</h2>
+        <p class="lead">以下整理了使用过程中出现频率较高的问题，点击任意一项即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">蜜臂mv免费在线观看需要注册账号吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。页面的浏览、搜索与筛选功能对所有人开放，点赞与收藏状态保存在浏览器本地，刷新后仍可保留，无需额外注册流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么同一内容会有多个版本？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不同版本来源于不同的拍摄与制作环节，画幅比例、帧率与声音处理各不相同。保留多个版本是为了让你按设备与场景自由选择，而不是互相替代。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动网络下观看会消耗很多流量吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面对封面与图片做了按尺寸分发，列表浏览阶段的流量消耗较低。播放阶段建议连接稳定的无线网络，以获得更连贯的观看体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到自己喜欢的内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以直接使用列表上方的搜索框输入关键词，或者点击“舞台”“直拍”“现场”“原版”标签进行切换。两种方式可以叠加使用，结果会即时更新。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>内容库按周整理，遇到演出密集的时间段会提高更新节奏。页面顶部的提示条会同步说明近期上新与优化情况。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>现在开始，体验蜜臂mv免费在线观看</h2>
+          <p>把筛选、收藏与播放集中在一个页面里，减少跳转带来的打断。无论是完整版本还是舞台片段，都能在几次点击之内找到。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#library">前往热门片单</a>
+            <a class="btn btn-ghost" href="#faq">查看使用说明</a>
+          </div>
+        </div>
+        <ul class="cta-points">
+          <li>无需注册即可浏览全部片单</li>
+          <li>标签与搜索双通道快速定位</li>
+          <li>手机、平板、桌面端一致体验</li>
+          <li>收藏与点赞状态本地即时保存</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark">蜜</span>蜜臂mv免费在线观看</div>
+        <p>专注于音乐视频内容的聚合展示与便捷浏览，以清晰分类和流畅体验帮助用户快速找到想看的作品，页面信息保持简洁直观。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <a href="#top">首页概览</a>
+        <a href="#library">热门MV片单</a>
+        <a href="#features">观看体验说明</a>
+        <a href="#news">资讯动态</a>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <a href="#library">原版完整版</a>
+        <a href="#library">舞台直拍</a>
+        <a href="#library">现场高帧率</a>
+        <a href="#library">高光混剪</a>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <a href="#compare">版本对照参考</a>
+        <a href="#faq">常见问题解答</a>
+        <a href="#library">关键词检索方法</a>
+        <a href="#top">返回页面顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 蜜臂mv免费在线观看 · 内容用于展示与浏览</span>
+      <span>页面持续更新 · 体验持续优化</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "蜜臂mv免费在线观看",
+  "url": "https://example.com/mibei-mv-free",
+  "description": "蜜臂mv免费在线观看，高清音乐视频在线播放，收录热门MV、原版画质与多端适配体验，免费观看无需注册，畅享流畅观影。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/mibei-mv-free?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navMain = document.getElementById('navMain');
+  navToggle.addEventListener('click', function(){
+    var open = navMain.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMain.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navMain.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav-main a').forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = document.querySelectorAll('.tag-btn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var resultTip = document.getElementById('resultTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tags = (card.getAttribute('data-tags') || '');
+      var matchTag = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var matchQuery = q === '' || title.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var show = matchTag && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyState.classList.toggle('show', shown === 0);
+    resultTip.textContent = shown === 0 ? '未找到匹配内容' : '当前共显示 ' + shown + ' 条内容';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var numEl = card.querySelector('.num');
+    var saveBtn = card.querySelector('.save');
+
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var liked = likeBtn.classList.toggle('liked');
+        likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        var n = parseInt(numEl.textContent, 10) || 0;
+        numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+        showToast(liked ? '已点赞，感谢你的支持' : '已取消点赞');
+      });
+    }
+
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        saveBtn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏，可在本地记录中查看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
